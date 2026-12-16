@@ -1,0 +1,22 @@
+{
+  "nome": "subir um degrau carregando ferramentas",
+  "massa_carga_kg": 3,
+  "passos": [
+    {"nome": "parar diante do degrau", "duracao_s": 2, "com_x_cm": 0, "com_y_cm": 3,
+     "apoio_largura_cm": 44, "apoio_profundidade_cm": 30,
+     "juntas": {"quadril": 10, "joelho": 14, "tornozelo": 5, "ombro": 15, "cotovelo": 25},
+     "velocidade_ms": 0.3, "forca_n": 40},
+    {"nome": "levantar o joelho direito", "duracao_s": 3, "com_x_cm": -6, "com_y_cm": 5,
+     "apoio_largura_cm": 30, "apoio_profundidade_cm": 30,
+     "juntas": {"quadril": 85, "joelho": 110, "tornozelo": 8, "ombro": 25, "cotovelo": 40},
+     "velocidade_ms": 0.25, "forca_n": 90},
+    {"nome": "apoiar o pé e transferir o peso", "duracao_s": 4, "com_x_cm": -4, "com_y_cm": 8,
+     "apoio_largura_cm": 36, "apoio_profundidade_cm": 52,
+     "juntas": {"quadril": 55, "joelho": 70, "tornozelo": 12, "ombro": 30, "cotovelo": 45},
+     "velocidade_ms": 0.2, "forca_n": 180},
+    {"nome": "subir o corpo e juntar os pés", "duracao_s": 4, "com_x_cm": 1, "com_y_cm": 4,
+     "apoio_largura_cm": 44, "apoio_profundidade_cm": 34,
+     "juntas": {"quadril": 20, "joelho": 26, "tornozelo": 6, "ombro": 20, "cotovelo": 35},
+     "velocidade_ms": 0.25, "forca_n": 150}
+  ]
+}
